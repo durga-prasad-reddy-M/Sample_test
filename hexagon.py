@@ -10,7 +10,7 @@ for i in range(80):
     c=colorsys.hsv_to_rgb(h,1,0.9)
     h+=1/n
     t.pencolor(c)
-    for j in range(5):
+    for j in range(7):
         t.forward(i-3)
         t.right(9*5)
         t.left(8)
