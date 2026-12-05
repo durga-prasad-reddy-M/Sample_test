@@ -6,7 +6,7 @@ t.pensize(2)
 t.speed(0)
 n=36
 h=0
-for i in range(90):
+for i in range(80):
     c=colorsys.hsv_to_rgb(h,1,0.9)
     h+=1/n
     t.pencolor(c)
